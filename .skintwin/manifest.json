@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jax-a11y/skintwin-ecosystem-design/main/schemas/ecosystem-manifest.schema.json",
+  "manifestVersion": "1.0",
+  "github": "jax-a11y/regimazone-org-mirror",
+  "layer": "marketing",
+  "role": "brand-archive",
+  "description": "Static SingleFile mirror of the RegimA Zone WordPress marketing site (regimazone.org), deployed via GitHub Pages.",
+  "designAlias": null,
+  "gatewayPrefix": null,
+  "provides": [],
+  "consumes": [],
+  "events": {
+    "publishes": [],
+    "subscribes": []
+  },
+  "ci": {
+    "workflows": [
+      "jekyll-gh-pages.yml (Pages deploy)"
+    ],
+    "usesReusable": false
+  },
+  "registry": "https://github.com/jax-a11y/skintwin-ecosystem-design/blob/main/registry/ecosystem.json"
+}
